@@ -6,7 +6,7 @@ import { createWebWorker } from 'https://cdn.jsdelivr.net/npm/typst-wasm@1.0.0/d
 const { useEffect, useState } = CMS.React;
 
 const TypstPreview = ({ entry, getCollection, window }) => {
-	const [result, setResult] = useState('');
+	const [result = '', setResult] = useState('');
 
 	const body = entry.getIn(['data', 'body']);
 	let bibliography;
@@ -68,7 +68,7 @@ const TypstPreview = ({ entry, getCollection, window }) => {
 		};
 	}, [body]);
 
-	const doc = new DOMParser().parseFromString(result || '', 'text/html');
+	const doc = new DOMParser().parseFromString(result, 'text/html');
 
 	for (const anchorLink of doc.querySelectorAll('a[href^="#"]')) {
 		anchorLink.setAttribute('href', `${window.location.href}${anchorLink.getAttribute('href')}`);
