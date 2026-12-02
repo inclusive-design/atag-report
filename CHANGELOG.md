@@ -1,5 +1,18 @@
 # Changelog
 
+## [2026.12.0](https://github.com/inclusive-design/atag-report/compare/v2026.10.0...v2026.12.0) (2026-12-01)
+
+
+### Bug Fixes
+
+* switch auth base_url ([d05393c](https://github.com/inclusive-design/atag-report/commit/d05393ccf99c899a926482268626caf1da64996b))
+
+
+### Miscellaneous Chores
+
+* **release:** bump version ([4dc21e2](https://github.com/inclusive-design/atag-report/commit/4dc21e2aaa1f71df1f631eb3770eaf3f28b91017))
+* **release:** bump version ([50dbaa9](https://github.com/inclusive-design/atag-report/commit/50dbaa96447683126a91c3bd5e60a937ff00480f))
+
 ## [2026.10.0](https://github.com/inclusive-design/atag-report/compare/v2026.10.0...v2026.10.0) (2026-10-13)
 
 
