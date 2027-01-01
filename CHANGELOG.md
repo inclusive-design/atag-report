@@ -1,5 +1,12 @@
 # Changelog
 
+## [2027.1.0](https://github.com/inclusive-design/atag-report/compare/v2026.12.0...v2027.1.0) (2027-01-01)
+
+
+### Miscellaneous Chores
+
+* **release:** bump version ([ea4a4c9](https://github.com/inclusive-design/atag-report/commit/ea4a4c9970776a6ea407d7551781e8f851fdd2f2))
+
 ## [2026.12.0](https://github.com/inclusive-design/atag-report/compare/v2026.10.0...v2026.12.0) (2026-12-01)
 
 
